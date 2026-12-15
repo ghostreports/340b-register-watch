@@ -1,0 +1,10 @@
+{
+  "name": "340b-register-watch",
+  "version": "1.0.0",
+  "description": "HRSA 340B covered entities, child sites and contract pharmacy arrangements, with registrations and pharmacy arrangements added or ended.",
+  "mcpServers": {
+    "340b-register-watch": {
+      "httpUrl": "https://340b.ghostreports.com/mcp"
+    }
+  }
+}

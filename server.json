@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ghostreports/340b-register-watch",
+  "title": "340B Register Watch by Ghost Reports",
+  "description": "HRSA 340B covered entities, child sites and contract pharmacies, with register changes",
+  "version": "1.0.0",
+  "websiteUrl": "https://340b.ghostreports.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://340b.ghostreports.com/mcp"
+    }
+  ]
+}
